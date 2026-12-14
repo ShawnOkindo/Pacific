@@ -42,7 +42,7 @@ PNWX.products = [
     lead: "0.018 mm Pb equiv.",
     blurb: "Thin attenuation gloves that keep tactile feedback for interventional work.",
     specs: ["Sterile pairs", "Sizes 6.5–8.5", "Powder-free", "Sold as a box of 5 pairs"],
-    image: "products/radiation-gloves.jpg",
+    image: "radiation-gloves.jpg",
   },
   {
     slug: "line-pair-phantom",
