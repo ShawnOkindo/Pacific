@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pacific Northwest X-Ray</title>
+  <meta name="description" content="Radiology supplies catalog — lead apparel, phantoms, barriers, and imaging accessories." />
+  <meta name="theme-color" content="#10242e" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="flex min-h-screen flex-col">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#/" class="logo" data-link>
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <path d="M4 16 L12 4 L20 16" fill="none" stroke="currentColor" stroke-width="1.6" />
+              <circle cx="12" cy="16" r="2.2" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-name">Pacific Northwest X-Ray</span>
+            <span class="logo-tag">Radiology supplies · since 1997</span>
+          </span>
+        </a>
+
+        <form class="header-search desktop-only" id="header-search">
+          <label class="sr-only" for="site-search">Search products</label>
+          <div class="search-field">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input id="site-search" type="search" placeholder="Search aprons, phantoms, grids…" autocomplete="off" />
+          </div>
+        </form>
+
+        <nav class="header-nav desktop-only">
+          <a href="#/catalog" data-link>Catalog</a>
+          <a href="#/cart" class="cart-btn" data-link aria-label="Quote cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span class="cart-badge" id="cart-badge" hidden>0</span>
+          </a>
+        </nav>
+
+        <button type="button" class="menu-toggle mobile-only" id="menu-toggle" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <div class="mobile-menu-top">
+          <button type="button" class="menu-close" id="menu-close" aria-label="Close menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+        <form class="mobile-search" id="mobile-search-form">
+          <label class="sr-only" for="mobile-search">Search products</label>
+          <input id="mobile-search" type="search" placeholder="Search the catalog" autocomplete="off" />
+        </form>
+        <nav class="mobile-nav" id="mobile-nav">
+          <a href="#/catalog" data-link>Catalog</a>
+          <div id="mobile-cats"></div>
+          <a href="#/cart" data-link id="mobile-cart-link">Quote cart (0)</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="flex-1" id="main"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Pacific Northwest X-Ray</p>
+          <p class="footer-meta">P.O. Box 625 · Gresham, OR 97030</p>
+          <p class="footer-meta">Phone 503-667-3000 · Toll-free 800-827-9729</p>
+        </div>
+        <div class="footer-meta">
+          <p class="footer-heading">Hours</p>
+          <p>Monday–Friday, 8:00–17:00 Pacific</p>
+        </div>
+        <div class="footer-links">
+          <a href="#/catalog" data-link>Browse catalog</a>
+          <a href="#/cart" data-link>Quote cart</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
