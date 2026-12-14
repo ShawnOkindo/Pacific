@@ -20,7 +20,7 @@ PNWX.products = [
     lead: "0.50 mm Pb equiv.",
     blurb: "Lightweight front-protection apron with even weight distribution for long fluoro cases.",
     specs: ["0.50 mm Pb equivalent at 100 kVp", "Adjustable buckle and belt", "Sizes S–XXL", "Ships in 2 business days"],
-    image: "products/apron.jpg",
+    image: "apron.jpg",
   },
   {
     slug: "fast-ship-lead-vest",
@@ -31,7 +31,7 @@ PNWX.products = [
     lead: "0.50 mm Pb equiv.",
     blurb: "Stocked vest for departments that cannot wait on a custom cut.",
     specs: ["In-stock sizes", "Shoulder relief panels", "0.50 mm front", "Same-week dispatch"],
-    image: "products/lead-vest.jpg",
+    image: "lead-vest.jpg",
   },
   {
     slug: "surgical-radiation-gloves",
@@ -53,7 +53,7 @@ PNWX.products = [
     lead: "Fluoro QC",
     blurb: "Precision line-pair plate for spatial resolution checks on fluoro and general rooms.",
     specs: ["0.6–5.0 lp/mm groups", "Lead-foil pattern", "Includes positioning stand", "Traceable certificate"],
-    image: "products/phantom.jpg",
+    image: "phantom.jpg",
   },
   {
     slug: "acr-medium-mri-phantom",
@@ -64,7 +64,7 @@ PNWX.products = [
     lead: "ACR geometry",
     blurb: "Medium geometry phantom for weekly and annual MRI accreditation checks.",
     specs: ["ACR-compatible inserts", "Filled and sealed", "Carry case included", "Protocol sheet"],
-    image: "products/acr-mri-phantom.jpg",
+    image: "acr-mri-phantom.jpg",
   },
   {
     slug: "system-test-kit",
@@ -75,7 +75,7 @@ PNWX.products = [
     lead: "Room QC",
     blurb: "Combined kVp, contrast, and resolution set for routine room QC.",
     specs: ["Three plates in one case", "Room log template", "Aluminum step wedge", "One-year recalibration option"],
-    image: "products/system-test-kit.jpg",
+    image: "system-test-kit.jpg",
   },
   {
     slug: "mobile-lead-barrier",
@@ -86,7 +86,7 @@ PNWX.products = [
     lead: "0.50 mm Pb + window",
     blurb: "Rolling barrier with a clear upper window so the tech stays in the room.",
     specs: ["90 cm width", "Locking casters", "Lead-acrylic window", "Assembles on site"],
-    image: "products/mobile-barrier.jpg",
+    image: "mobile-barrier.jpg",
   },
   {
     slug: "lead-glass-panel",
@@ -97,7 +97,7 @@ PNWX.products = [
     lead: "2.0 mm Pb equiv.",
     blurb: "Control-booth glazing cut to a standard opening. Custom sizes quoted on request.",
     specs: ["12 × 16 in stock size", "2.0 mm Pb equivalent", "Polished edges", "Lead time 10 days for custom"],
-    image: "products/lead-glass.jpg",
+    image: "lead-glass.jpg",
   },
   {
     slug: "lead-curtain",
@@ -108,7 +108,7 @@ PNWX.products = [
     lead: "0.50 mm Pb",
     blurb: "Overlap strips that hang from a fluoro table rail.",
     specs: ["60 cm drop", "Rail clips included", "Replaceable strips", "Navy vinyl face"],
-    image: "products/lead-curtain.jpg",
+    image: "lead-curtain.jpg",
   },
   {
     slug: "xray-table-pad",
@@ -119,7 +119,7 @@ PNWX.products = [
     lead: "Radiolucent",
     blurb: "Sealed vinyl pad that stays radiolucent and wipes clean between patients.",
     specs: ["80 × 200 cm", "2.5 cm foam", "Fluid-proof cover", "Strap anchors"],
-    image: "products/table-pad.jpg",
+    image: "table-pad.jpg",
   },
   {
     slug: "antiscatter-grid",
@@ -130,7 +130,7 @@ PNWX.products = [
     lead: "10:1 ratio",
     blurb: "Focused grid for general rooms. Specify SID when you order.",
     specs: ["103 lines per inch", "10:1 ratio", "40 in SID stocked", "Carbon-fiber cover"],
-    image: "products/antiscatter-grid.jpg",
+    image: "antiscatter-grid.jpg",
   },
   {
     slug: "merchant-board",
@@ -141,7 +141,7 @@ PNWX.products = [
     lead: "Patellar views",
     blurb: "Stable board for sunrise and merchant knee views without improvising wedges.",
     specs: ["30° and 45° stops", "Radiolucent deck", "Non-slip feet", "Fits standard tables"],
-    image: "products/merchant-board.jpg",
+    image: "merchant-board.jpg",
   },
   {
     slug: "small-animal-positioner",
@@ -152,7 +152,7 @@ PNWX.products = [
     lead: "Foam cradle",
     blurb: "Radiolucent cradle and straps for canine and feline extremities.",
     specs: ["Three cradle sizes", "Hook-and-loop straps", "Autoclave-safe covers", "Storage tray"],
-    image: "products/animal-positioner.jpg",
+    image: "animal-positioner.jpg",
   },
   {
     slug: "silver-recovery",
@@ -163,7 +163,7 @@ PNWX.products = [
     lead: "Processor effluent",
     blurb: "Two-cartridge recovery unit sized for a single automatic processor.",
     specs: ["Flow meter", "Replacement cartridges sold separately", "Wall or floor mount", "Compliance log sheet"],
-    image: "products/silver-recovery.jpg",
+    image: "silver-recovery.jpg",
   },
 ];
 
